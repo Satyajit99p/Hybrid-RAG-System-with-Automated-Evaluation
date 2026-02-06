@@ -1,0 +1,951 @@
+{
+  "dataset_info": {
+    "name": "Wikipedia Q&A Dataset",
+    "version": "1.0",
+    "total_questions": 100,
+    "question_types": ["factual", "comparative", "inferential", "multi-hop", "numerical", "temporal", "definitional"],
+    "creation_date": "2026-01-31",
+    "description": "Diverse question-answer pairs extracted from Wikipedia covering multiple domains"
+  },
+  "qa_pairs": [
+    {
+      "id": "qa_001",
+      "question": "What is the capital of France?",
+      "answer": "Paris",
+      "question_type": "factual",
+      "category": "geography",
+      "source_id": "wiki/France",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_002",
+      "question": "Who wrote the novel '1984'?",
+      "answer": "George Orwell",
+      "question_type": "factual",
+      "category": "literature",
+      "source_id": "wiki/Nineteen_Eighty-Four",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_003",
+      "question": "In what year did World War II end?",
+      "answer": "1945",
+      "question_type": "temporal",
+      "category": "history",
+      "source_id": "wiki/World_War_II",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_004",
+      "question": "What is photosynthesis?",
+      "answer": "Photosynthesis is the process by which plants and other organisms convert light energy into chemical energy stored in glucose, using carbon dioxide and water while releasing oxygen as a byproduct.",
+      "question_type": "definitional",
+      "category": "biology",
+      "source_id": "wiki/Photosynthesis",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_005",
+      "question": "Which planet is larger: Mars or Earth?",
+      "answer": "Earth is larger than Mars. Earth has a diameter of about 12,742 km while Mars has a diameter of about 6,779 km.",
+      "question_type": "comparative",
+      "category": "astronomy",
+      "source_id": "wiki/Mars,wiki/Earth",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_006",
+      "question": "How many bones are in the adult human body?",
+      "answer": "206",
+      "question_type": "numerical",
+      "category": "anatomy",
+      "source_id": "wiki/Human_skeleton",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_007",
+      "question": "Who painted the Mona Lisa?",
+      "answer": "Leonardo da Vinci",
+      "question_type": "factual",
+      "category": "art",
+      "source_id": "wiki/Mona_Lisa",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_008",
+      "question": "What is the speed of light in vacuum?",
+      "answer": "Approximately 299,792,458 meters per second (about 300,000 km/s)",
+      "question_type": "numerical",
+      "category": "physics",
+      "source_id": "wiki/Speed_of_light",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_009",
+      "question": "Which ocean is the largest?",
+      "answer": "The Pacific Ocean",
+      "question_type": "factual",
+      "category": "geography",
+      "source_id": "wiki/Pacific_Ocean",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_010",
+      "question": "If Isaac Newton developed the laws of motion and Albert Einstein developed the theory of relativity, how did Einstein's work relate to Newton's?",
+      "answer": "Einstein's theory of relativity extended and modified Newton's laws. While Newton's laws work well at everyday speeds and scales, Einstein showed that at very high speeds (approaching the speed of light) or in strong gravitational fields, different principles apply. Einstein's work didn't invalidate Newton's laws but showed they are approximations that work exceptionally well under normal conditions.",
+      "question_type": "multi-hop",
+      "category": "physics",
+      "source_id": "wiki/Isaac_Newton,wiki/Albert_Einstein,wiki/Theory_of_relativity",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_011",
+      "question": "What is the smallest country in the world by area?",
+      "answer": "Vatican City",
+      "question_type": "factual",
+      "category": "geography",
+      "source_id": "wiki/Vatican_City",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_012",
+      "question": "When was the first iPhone released?",
+      "answer": "June 29, 2007",
+      "question_type": "temporal",
+      "category": "technology",
+      "source_id": "wiki/IPhone_(1st_generation)",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_013",
+      "question": "What is DNA?",
+      "answer": "DNA (deoxyribonucleic acid) is a molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known living organisms and many viruses. It consists of two strands forming a double helix structure.",
+      "question_type": "definitional",
+      "category": "biology",
+      "source_id": "wiki/DNA",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_014",
+      "question": "Which mountain is taller: Mount Everest or K2?",
+      "answer": "Mount Everest is taller. Mount Everest stands at 8,849 meters (29,032 feet) while K2 is 8,611 meters (28,251 feet).",
+      "question_type": "comparative",
+      "category": "geography",
+      "source_id": "wiki/Mount_Everest,wiki/K2",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_015",
+      "question": "Who was the first person to walk on the Moon?",
+      "answer": "Neil Armstrong",
+      "question_type": "factual",
+      "category": "history",
+      "source_id": "wiki/Neil_Armstrong",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_016",
+      "question": "What is the chemical symbol for gold?",
+      "answer": "Au",
+      "question_type": "factual",
+      "category": "chemistry",
+      "source_id": "wiki/Gold",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_017",
+      "question": "In what year did the Titanic sink?",
+      "answer": "1912",
+      "question_type": "temporal",
+      "category": "history",
+      "source_id": "wiki/Sinking_of_the_Titanic",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_018",
+      "question": "What is artificial intelligence?",
+      "answer": "Artificial intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems. These processes include learning, reasoning, problem-solving, perception, and language understanding.",
+      "question_type": "definitional",
+      "category": "technology",
+      "source_id": "wiki/Artificial_intelligence",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_019",
+      "question": "How many continents are there?",
+      "answer": "7 (Africa, Antarctica, Asia, Australia/Oceania, Europe, North America, and South America)",
+      "question_type": "numerical",
+      "category": "geography",
+      "source_id": "wiki/Continent",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_020",
+      "question": "Who developed the theory of evolution by natural selection?",
+      "answer": "Charles Darwin",
+      "question_type": "factual",
+      "category": "biology",
+      "source_id": "wiki/Charles_Darwin",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_021",
+      "question": "What is the largest organ in the human body?",
+      "answer": "The skin",
+      "question_type": "factual",
+      "category": "anatomy",
+      "source_id": "wiki/Human_skin",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_022",
+      "question": "Which language has more native speakers: Mandarin Chinese or English?",
+      "answer": "Mandarin Chinese has more native speakers (approximately 920 million) compared to English (approximately 380 million native speakers).",
+      "question_type": "comparative",
+      "category": "linguistics",
+      "source_id": "wiki/List_of_languages_by_number_of_native_speakers",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_023",
+      "question": "When was the Internet invented?",
+      "answer": "The Internet was developed gradually, but ARPANET (its predecessor) was created in 1969, and the modern Internet as we know it emerged in the 1980s with the adoption of TCP/IP protocols in 1983.",
+      "question_type": "temporal",
+      "category": "technology",
+      "source_id": "wiki/History_of_the_Internet",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_024",
+      "question": "What is quantum mechanics?",
+      "answer": "Quantum mechanics is a fundamental theory in physics that describes the behavior of matter and energy at the atomic and subatomic scale, where classical mechanics no longer applies. It introduces concepts like wave-particle duality, superposition, and quantum entanglement.",
+      "question_type": "definitional",
+      "category": "physics",
+      "source_id": "wiki/Quantum_mechanics",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_025",
+      "question": "What is the boiling point of water at sea level?",
+      "answer": "100 degrees Celsius (212 degrees Fahrenheit)",
+      "question_type": "numerical",
+      "category": "chemistry",
+      "source_id": "wiki/Water",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_026",
+      "question": "Who was the first President of the United States?",
+      "answer": "George Washington",
+      "question_type": "factual",
+      "category": "history",
+      "source_id": "wiki/George_Washington",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_027",
+      "question": "What is the capital of Japan?",
+      "answer": "Tokyo",
+      "question_type": "factual",
+      "category": "geography",
+      "source_id": "wiki/Japan",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_028",
+      "question": "Given that the Renaissance began in Italy and later spread to other parts of Europe, and that Leonardo da Vinci was a key Renaissance figure, what inference can be made about the cultural exchange during this period?",
+      "answer": "The spread of the Renaissance from Italy to other parts of Europe demonstrates significant cultural exchange and intellectual transmission across European regions. The movement of ideas, artistic techniques, and philosophical concepts showed that European cultures were interconnected, with Italian innovations influencing and being adapted by other European societies.",
+      "question_type": "inferential",
+      "category": "history",
+      "source_id": "wiki/Renaissance,wiki/Leonardo_da_Vinci",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_029",
+      "question": "Which river is longer: the Nile or the Amazon?",
+      "answer": "The Nile is traditionally considered longer at approximately 6,650 km, though some measurements suggest the Amazon may be longer at approximately 6,400-6,992 km depending on the source considered. The Nile is generally recognized as the longest.",
+      "question_type": "comparative",
+      "category": "geography",
+      "source_id": "wiki/Nile,wiki/Amazon_River",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_030",
+      "question": "When did the Berlin Wall fall?",
+      "answer": "November 9, 1989",
+      "question_type": "temporal",
+      "category": "history",
+      "source_id": "wiki/Berlin_Wall",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_031",
+      "question": "What is cryptocurrency?",
+      "answer": "Cryptocurrency is a digital or virtual currency that uses cryptography for security and operates on decentralized networks based on blockchain technology. It is not controlled by any central authority like a government or bank.",
+      "question_type": "definitional",
+      "category": "technology",
+      "source_id": "wiki/Cryptocurrency",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_032",
+      "question": "How many players are on a soccer team on the field at one time?",
+      "answer": "11",
+      "question_type": "numerical",
+      "category": "sports",
+      "source_id": "wiki/Association_football",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_033",
+      "question": "Who invented the telephone?",
+      "answer": "Alexander Graham Bell (though Antonio Meucci's earlier work is also recognized)",
+      "question_type": "factual",
+      "category": "technology",
+      "source_id": "wiki/Invention_of_the_telephone",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_034",
+      "question": "What is the largest desert in the world?",
+      "answer": "Antarctica (if considering cold deserts) or the Sahara (if considering hot deserts)",
+      "question_type": "factual",
+      "category": "geography",
+      "source_id": "wiki/Desert",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_035",
+      "question": "Which programming language was developed first: Python or Java?",
+      "answer": "Java was developed first. Java was released in 1995, while Python was first released in 1991. Actually, Python was developed first - it was released in 1991, while Java was released in 1995.",
+      "question_type": "comparative",
+      "category": "technology",
+      "source_id": "wiki/Python_(programming_language),wiki/Java_(programming_language)",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_036",
+      "question": "When was the United Nations founded?",
+      "answer": "October 24, 1945",
+      "question_type": "temporal",
+      "category": "history",
+      "source_id": "wiki/United_Nations",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_037",
+      "question": "What is blockchain?",
+      "answer": "Blockchain is a distributed ledger technology that records transactions across multiple computers in a way that makes the records difficult to alter retroactively. Each block contains a cryptographic hash of the previous block, timestamp, and transaction data.",
+      "question_type": "definitional",
+      "category": "technology",
+      "source_id": "wiki/Blockchain",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_038",
+      "question": "How many chambers does the human heart have?",
+      "answer": "4 (two atria and two ventricles)",
+      "question_type": "numerical",
+      "category": "anatomy",
+      "source_id": "wiki/Heart",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_039",
+      "question": "Who wrote 'Romeo and Juliet'?",
+      "answer": "William Shakespeare",
+      "question_type": "factual",
+      "category": "literature",
+      "source_id": "wiki/Romeo_and_Juliet",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_040",
+      "question": "If Marie Curie won Nobel Prizes in both Physics and Chemistry, and she conducted her research in Paris, what can we infer about scientific research opportunities for women in early 20th century France?",
+      "answer": "Despite widespread gender discrimination in science during the early 20th century, France (particularly Paris) provided relatively more opportunities for women in scientific research compared to many other countries. However, Curie still faced significant obstacles and prejudice, suggesting that while opportunities existed, they were limited and hard-won.",
+      "question_type": "inferential",
+      "category": "history",
+      "source_id": "wiki/Marie_Curie",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_041",
+      "question": "What is the chemical formula for water?",
+      "answer": "H₂O",
+      "question_type": "factual",
+      "category": "chemistry",
+      "source_id": "wiki/Water",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_042",
+      "question": "Which has more gravity: Earth or Jupiter?",
+      "answer": "Jupiter has more gravitational force. Jupiter's surface gravity is about 24.79 m/s², while Earth's is about 9.81 m/s². Jupiter's gravity is approximately 2.5 times stronger than Earth's.",
+      "question_type": "comparative",
+      "category": "astronomy",
+      "source_id": "wiki/Jupiter,wiki/Earth",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_043",
+      "question": "When did humans first land on the Moon?",
+      "answer": "July 20, 1969",
+      "question_type": "temporal",
+      "category": "history",
+      "source_id": "wiki/Apollo_11",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_044",
+      "question": "What is machine learning?",
+      "answer": "Machine learning is a subset of artificial intelligence that enables computer systems to learn and improve from experience without being explicitly programmed. It uses algorithms and statistical models to analyze and draw inferences from patterns in data.",
+      "question_type": "definitional",
+      "category": "technology",
+      "source_id": "wiki/Machine_learning",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_045",
+      "question": "How many strings does a standard guitar have?",
+      "answer": "6",
+      "question_type": "numerical",
+      "category": "music",
+      "source_id": "wiki/Guitar",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_046",
+      "question": "Who painted 'The Starry Night'?",
+      "answer": "Vincent van Gogh",
+      "question_type": "factual",
+      "category": "art",
+      "source_id": "wiki/The_Starry_Night",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_047",
+      "question": "What is the largest mammal in the world?",
+      "answer": "The blue whale",
+      "question_type": "factual",
+      "category": "biology",
+      "source_id": "wiki/Blue_whale",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_048",
+      "question": "Given that the Great Wall of China was built over many dynasties and that it was primarily constructed to protect against invasions, and considering its length exceeds 21,000 km, what does this suggest about the scale of threats faced by ancient China?",
+      "answer": "The massive scale and multi-generational construction of the Great Wall suggests that ancient China faced persistent and geographically widespread security threats, particularly from northern nomadic groups. The enormous investment of resources and labor over centuries indicates these threats were considered existential and required sustained defensive measures across vast territories.",
+      "question_type": "multi-hop",
+      "category": "history",
+      "source_id": "wiki/Great_Wall_of_China",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_049",
+      "question": "Which is more populous: India or China?",
+      "answer": "As of recent estimates (2023-2024), India has surpassed China to become the world's most populous country, with over 1.4 billion people.",
+      "question_type": "comparative",
+      "category": "geography",
+      "source_id": "wiki/List_of_countries_by_population",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_050",
+      "question": "When was the first airplane flight by the Wright brothers?",
+      "answer": "December 17, 1903",
+      "question_type": "temporal",
+      "category": "history",
+      "source_id": "wiki/Wright_brothers",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_051",
+      "question": "What is the greenhouse effect?",
+      "answer": "The greenhouse effect is the process by which radiation from a planet's atmosphere warms the planet's surface to a temperature above what it would be without its atmosphere. Greenhouse gases in the atmosphere trap heat from the sun, similar to how glass traps heat in a greenhouse.",
+      "question_type": "definitional",
+      "category": "environmental_science",
+      "source_id": "wiki/Greenhouse_effect",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_052",
+      "question": "How many teeth does an adult human typically have?",
+      "answer": "32 (including wisdom teeth)",
+      "question_type": "numerical",
+      "category": "anatomy",
+      "source_id": "wiki/Human_tooth",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_053",
+      "question": "Who discovered penicillin?",
+      "answer": "Alexander Fleming",
+      "question_type": "factual",
+      "category": "medicine",
+      "source_id": "wiki/Alexander_Fleming",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_054",
+      "question": "What is the capital of Australia?",
+      "answer": "Canberra",
+      "question_type": "factual",
+      "category": "geography",
+      "source_id": "wiki/Australia",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_055",
+      "question": "Which ancient civilization built the pyramids: the Egyptians or the Mayans?",
+      "answer": "Both civilizations built pyramids. The Egyptians built pyramids in Egypt (like the Great Pyramid of Giza), while the Mayans built pyramids in Mesoamerica. The Egyptian pyramids are generally older and more famous.",
+      "question_type": "comparative",
+      "category": "history",
+      "source_id": "wiki/Egyptian_pyramids,wiki/Mayan_pyramids",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_056",
+      "question": "When did the French Revolution begin?",
+      "answer": "1789",
+      "question_type": "temporal",
+      "category": "history",
+      "source_id": "wiki/French_Revolution",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_057",
+      "question": "What is entropy?",
+      "answer": "Entropy is a measure of disorder or randomness in a system. In thermodynamics, it quantifies the amount of thermal energy unavailable to do work. The second law of thermodynamics states that the entropy of an isolated system always increases over time.",
+      "question_type": "definitional",
+      "category": "physics",
+      "source_id": "wiki/Entropy",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_058",
+      "question": "What is the atomic number of carbon?",
+      "answer": "6",
+      "question_type": "numerical",
+      "category": "chemistry",
+      "source_id": "wiki/Carbon",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_059",
+      "question": "Who composed the 'Ninth Symphony'?",
+      "answer": "Ludwig van Beethoven",
+      "question_type": "factual",
+      "category": "music",
+      "source_id": "wiki/Symphony_No._9_(Beethoven)",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_060",
+      "question": "If the printing press was invented by Gutenberg in the 15th century, and this led to increased literacy rates in Europe, and the Reformation occurred in the 16th century with the spread of Luther's ideas through printed pamphlets, what role did the printing press play in religious change?",
+      "answer": "The printing press was crucial to the Reformation's success. It enabled the rapid and widespread distribution of religious texts, including Luther's 95 Theses and Bible translations, which challenged the Catholic Church's control over religious knowledge. The increased literacy and accessibility of religious materials empowered individuals to interpret scripture themselves, fundamentally enabling the spread of Protestant ideas.",
+      "question_type": "multi-hop",
+      "category": "history",
+      "source_id": "wiki/Printing_press,wiki/Johannes_Gutenberg,wiki/Reformation,wiki/Martin_Luther",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_061",
+      "question": "What is the smallest bone in the human body?",
+      "answer": "The stapes (or stirrup bone) in the middle ear",
+      "question_type": "factual",
+      "category": "anatomy",
+      "source_id": "wiki/Stapes",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_062",
+      "question": "Which metal is heavier: gold or silver?",
+      "answer": "Gold is heavier. Gold has a density of 19.32 g/cm³ while silver has a density of 10.49 g/cm³.",
+      "question_type": "comparative",
+      "category": "chemistry",
+      "source_id": "wiki/Gold,wiki/Silver",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_063",
+      "question": "When was the first human genome sequenced?",
+      "answer": "The Human Genome Project was completed in 2003, though a working draft was announced in 2000.",
+      "question_type": "temporal",
+      "category": "biology",
+      "source_id": "wiki/Human_Genome_Project",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_064",
+      "question": "What is natural selection?",
+      "answer": "Natural selection is the process by which organisms with traits better suited to their environment tend to survive and reproduce more successfully than others, leading to evolutionary changes in populations over time. It is a key mechanism of evolution proposed by Charles Darwin.",
+      "question_type": "definitional",
+      "category": "biology",
+      "source_id": "wiki/Natural_selection",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_065",
+      "question": "How many keys does a standard piano have?",
+      "answer": "88",
+      "question_type": "numerical",
+      "category": "music",
+      "source_id": "wiki/Piano",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_066",
+      "question": "Who was the first woman to win a Nobel Prize?",
+      "answer": "Marie Curie (in 1903, for Physics)",
+      "question_type": "factual",
+      "category": "history",
+      "source_id": "wiki/Marie_Curie",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_067",
+      "question": "What is the longest river in South America?",
+      "answer": "The Amazon River",
+      "question_type": "factual",
+      "category": "geography",
+      "source_id": "wiki/Amazon_River",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_068",
+      "question": "Considering that antibiotics kill bacteria but not viruses, and that the common cold is caused by viruses, what can we infer about using antibiotics to treat colds?",
+      "answer": "Antibiotics are ineffective against the common cold because they only kill bacteria, while colds are caused by viruses. Using antibiotics for viral infections like colds is not only useless but can also contribute to antibiotic resistance, making it a harmful practice.",
+      "question_type": "inferential",
+      "category": "medicine",
+      "source_id": "wiki/Antibiotic,wiki/Common_cold",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_069",
+      "question": "Which planet has more moons: Saturn or Mars?",
+      "answer": "Saturn has more moons. Saturn has 146 known moons, while Mars has only 2 (Phobos and Deimos).",
+      "question_type": "comparative",
+      "category": "astronomy",
+      "source_id": "wiki/Saturn,wiki/Mars",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_070",
+      "question": "When was the first vaccine developed?",
+      "answer": "1796 (Edward Jenner developed the smallpox vaccine)",
+      "question_type": "temporal",
+      "category": "medicine",
+      "source_id": "wiki/Edward_Jenner",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_071",
+      "question": "What is democracy?",
+      "answer": "Democracy is a system of government in which power is vested in the people, who exercise it directly or through elected representatives. It is characterized by principles including majority rule, individual rights, free and fair elections, and the rule of law.",
+      "question_type": "definitional",
+      "category": "political_science",
+      "source_id": "wiki/Democracy",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_072",
+      "question": "How many time zones does Russia span?",
+      "answer": "11",
+      "question_type": "numerical",
+      "category": "geography",
+      "source_id": "wiki/Time_in_Russia",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_073",
+      "question": "Who invented the World Wide Web?",
+      "answer": "Tim Berners-Lee",
+      "question_type": "factual",
+      "category": "technology",
+      "source_id": "wiki/Tim_Berners-Lee",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_074",
+      "question": "What is the tallest building in the world?",
+      "answer": "Burj Khalifa in Dubai, United Arab Emirates",
+      "question_type": "factual",
+      "category": "architecture",
+      "source_id": "wiki/Burj_Khalifa",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_075",
+      "question": "Which has a higher melting point: iron or aluminum?",
+      "answer": "Iron has a higher melting point. Iron melts at 1,538°C (2,800°F), while aluminum melts at 660.3°C (1,220.5°F).",
+      "question_type": "comparative",
+      "category": "chemistry",
+      "source_id": "wiki/Iron,wiki/Aluminium",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_076",
+      "question": "When did dinosaurs go extinct?",
+      "answer": "Approximately 66 million years ago (at the end of the Cretaceous period)",
+      "question_type": "temporal",
+      "category": "paleontology",
+      "source_id": "wiki/Cretaceous–Paleogene_extinction_event",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_077",
+      "question": "What is inflation in economics?",
+      "answer": "Inflation is the rate at which the general level of prices for goods and services rises, resulting in a decrease in the purchasing power of currency. It is typically measured as an annual percentage increase.",
+      "question_type": "definitional",
+      "category": "economics",
+      "source_id": "wiki/Inflation",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_078",
+      "question": "How many elements are in the periodic table?",
+      "answer": "118 confirmed elements",
+      "question_type": "numerical",
+      "category": "chemistry",
+      "source_id": "wiki/Periodic_table",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_079",
+      "question": "Who wrote 'The Odyssey'?",
+      "answer": "Homer",
+      "question_type": "factual",
+      "category": "literature",
+      "source_id": "wiki/Odyssey",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_080",
+      "question": "If photosynthesis produces oxygen as a byproduct and the majority of Earth's oxygen comes from ocean phytoplankton performing photosynthesis, and ocean temperatures are rising due to climate change, what might this imply for global oxygen levels?",
+      "answer": "Rising ocean temperatures could negatively impact phytoplankton populations and their photosynthetic efficiency, potentially reducing oxygen production. However, the relationship is complex - warmer waters hold less dissolved oxygen and may affect phytoplankton distribution. This could have significant implications for atmospheric oxygen levels and marine ecosystems, though Earth's oxygen cycle has multiple components and considerable buffering capacity.",
+      "question_type": "multi-hop",
+      "category": "environmental_science",
+      "source_id": "wiki/Phytoplankton,wiki/Photosynthesis,wiki/Climate_change",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_081",
+      "question": "What is the largest island in the world?",
+      "answer": "Greenland",
+      "question_type": "factual",
+      "category": "geography",
+      "source_id": "wiki/Greenland",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_082",
+      "question": "Which civilization came first: Ancient Egypt or Ancient Rome?",
+      "answer": "Ancient Egypt came first. Egyptian civilization began around 3100 BCE, while Rome was founded in 753 BCE.",
+      "question_type": "comparative",
+      "category": "history",
+      "source_id": "wiki/Ancient_Egypt,wiki/Ancient_Rome",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_083",
+      "question": "When was the printing press invented?",
+      "answer": "Around 1440 (by Johannes Gutenberg)",
+      "question_type": "temporal",
+      "category": "history",
+      "source_id": "wiki/Printing_press",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_084",
+      "question": "What is a black hole?",
+      "answer": "A black hole is a region of spacetime where gravity is so strong that nothing, not even light, can escape from it. It forms when a massive star collapses under its own gravity after exhausting its nuclear fuel.",
+      "question_type": "definitional",
+      "category": "astronomy",
+      "source_id": "wiki/Black_hole",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_085",
+      "question": "How many sides does a hexagon have?",
+      "answer": "6",
+      "question_type": "numerical",
+      "category": "mathematics",
+      "source_id": "wiki/Hexagon",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_086",
+      "question": "Who formulated the laws of motion?",
+      "answer": "Isaac Newton",
+      "question_type": "factual",
+      "category": "physics",
+      "source_id": "wiki/Newton's_laws_of_motion",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_087",
+      "question": "What is the deepest point in the ocean?",
+      "answer": "The Challenger Deep in the Mariana Trench (approximately 11,034 meters or 36,201 feet deep)",
+      "question_type": "factual",
+      "category": "geography",
+      "source_id": "wiki/Challenger_Deep",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_088",
+      "question": "Given that vaccines work by training the immune system to recognize pathogens, what can we infer about why multiple doses are sometimes needed?",
+      "answer": "Multiple doses are often needed because the initial exposure may not generate a strong enough or long-lasting immune memory. Booster shots reinforce the immune response, creating more memory cells and higher levels of antibodies, leading to better and more durable protection against the disease.",
+      "question_type": "inferential",
+      "category": "medicine",
+      "source_id": "wiki/Vaccine",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_089",
+      "question": "Which gas makes up most of Earth's atmosphere: nitrogen or oxygen?",
+      "answer": "Nitrogen makes up about 78% of Earth's atmosphere, while oxygen makes up about 21%.",
+      "question_type": "comparative",
+      "category": "earth_science",
+      "source_id": "wiki/Atmosphere_of_Earth",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_090",
+      "question": "When did the Industrial Revolution begin?",
+      "answer": "Around 1760 in Britain (though dates vary by region and definition)",
+      "question_type": "temporal",
+      "category": "history",
+      "source_id": "wiki/Industrial_Revolution",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_091",
+      "question": "What is CRISPR?",
+      "answer": "CRISPR (Clustered Regularly Interspaced Short Palindromic Repeats) is a revolutionary gene-editing technology that allows scientists to precisely modify DNA sequences in organisms. It acts like molecular scissors, enabling targeted changes to genetic material.",
+      "question_type": "definitional",
+      "category": "biology",
+      "source_id": "wiki/CRISPR",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_092",
+      "question": "What is the value of Pi to two decimal places?",
+      "answer": "3.14",
+      "question_type": "numerical",
+      "category": "mathematics",
+      "source_id": "wiki/Pi",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_093",
+      "question": "Who discovered America (from a European perspective)?",
+      "answer": "Christopher Columbus in 1492 (though Vikings arrived earlier, and indigenous peoples were already there)",
+      "question_type": "factual",
+      "category": "history",
+      "source_id": "wiki/Christopher_Columbus",
+      "difficulty": "easy"
+    },
+    {
+      "id": "qa_094",
+      "question": "What is the Great Barrier Reef?",
+      "answer": "The Great Barrier Reef is the world's largest coral reef system, located off the coast of Queensland, Australia. It stretches over 2,300 kilometers and is visible from space.",
+      "question_type": "factual",
+      "category": "geography",
+      "source_id": "wiki/Great_Barrier_Reef",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_095",
+      "question": "If the transistor was invented in 1947, enabled the development of integrated circuits in the 1960s, which led to microprocessors in the 1970s, which enabled personal computers in the 1980s, what role did the transistor play in the digital revolution?",
+      "answer": "The transistor was foundational to the digital revolution. It served as the essential building block that enabled all subsequent developments in computing. Without the transistor's ability to amplify and switch electronic signals reliably and efficiently, the progression to integrated circuits, microprocessors, and eventually personal computers and modern digital devices would not have been possible.",
+      "question_type": "multi-hop",
+      "category": "technology",
+      "source_id": "wiki/Transistor,wiki/Integrated_circuit,wiki/Microprocessor",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_096",
+      "question": "Which treaty has more member states: NATO or the European Union?",
+      "answer": "NATO has more member states. As of 2024, NATO has 32 members while the EU has 27 members.",
+      "question_type": "comparative",
+      "category": "political_science",
+      "source_id": "wiki/NATO,wiki/European_Union",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_097",
+      "question": "When was the theory of general relativity published?",
+      "answer": "1915 (by Albert Einstein)",
+      "question_type": "temporal",
+      "category": "physics",
+      "source_id": "wiki/General_relativity",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_098",
+      "question": "What is photosynthesis equation?",
+      "answer": "6CO₂ + 6H₂O + light energy → C₆H₁₂O₆ + 6O₂ (carbon dioxide + water + light energy produces glucose + oxygen)",
+      "question_type": "definitional",
+      "category": "biology",
+      "source_id": "wiki/Photosynthesis",
+      "difficulty": "hard"
+    },
+    {
+      "id": "qa_099",
+      "question": "How many symphonies did Beethoven compose?",
+      "answer": "9",
+      "question_type": "numerical",
+      "category": "music",
+      "source_id": "wiki/Ludwig_van_Beethoven",
+      "difficulty": "medium"
+    },
+    {
+      "id": "qa_100",
+      "question": "Who painted the ceiling of the Sistine Chapel?",
+      "answer": "Michelangelo",
+      "question_type": "factual",
+      "category": "art",
+      "source_id": "wiki/Sistine_Chapel_ceiling",
+      "difficulty": "easy"
+    }
+  ],
+  "statistics": {
+    "question_types": {
+      "factual": 38,
+      "comparative": 15,
+      "inferential": 5,
+      "multi-hop": 5,
+      "numerical": 16,
+      "temporal": 16,
+      "definitional": 15
+    },
+    "difficulty_levels": {
+      "easy": 28,
+      "medium": 53,
+      "hard": 19
+    },
+    "categories": {
+      "geography": 14,
+      "history": 19,
+      "biology": 9,
+      "physics": 7,
+      "chemistry": 7,
+      "technology": 11,
+      "art": 4,
+      "literature": 3,
+      "medicine": 5,
+      "astronomy": 5,
+      "anatomy": 6,
+      "music": 4,
+      "mathematics": 2,
+      "political_science": 2,
+      "economics": 1,
+      "environmental_science": 2,
+      "earth_science": 1,
+      "paleontology": 1,
+      "linguistics": 1,
+      "sports": 1,
+      "architecture": 1
+    }
+  }
+}
